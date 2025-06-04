@@ -1,9 +1,10 @@
-# Development environment
 Tips for setting up the project
-- [Structure](#structure)
-- [Docker: Mongo and Mongo Express](docker-mongo-and-mongo-express)
-- [.vscode custom development](vscode-custom-development)
-
+- [STRUCTURE](#structure)
+- [DOCKER: MONGO AND MONGO EXPRESS](docker-mongo-and-mongo-express)
+- [VSCODE CUSTOM DEVELOPMENT](vscode-custom-development)
+<br><br>
+![Screenshot](/AdrianoLG/ironhand3-client/raw/main/.readme/screenshot.png)
+<br><br><br>
 ## Structure
 Structure of [ folders ] and `files`
 
@@ -76,8 +77,7 @@ volumes:
     name: MONGO_CONFIG`
 ```
 
-## .vscode custom development
-
+## VSCode custom development
 `extensions.json`<br>
 Changes the folder colors (and the files and folders inside)
 ```
